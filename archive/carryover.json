@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T01:04:28.483458+00:00",
-  "updated_date": "20261231",
+  "generated_at": "2027-01-01T01:36:13.979267+00:00",
+  "updated_date": "20270101",
   "carryover_days": 9,
   "tag_states": {
     "SR": {
@@ -9,7 +9,7 @@
       "items": []
     },
     "Rec": {
-      "updated_date": "20261231",
+      "updated_date": "20270101",
       "carryover_days": 9,
       "items": []
     }
